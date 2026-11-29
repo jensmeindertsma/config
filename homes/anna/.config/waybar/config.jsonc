@@ -4,11 +4,13 @@
   "spacing": 8,
 
   "modules-left": [
-    "hyprland/workspaces"
+    "hyprland/workspaces",
+    "custom/separator",
+    "hyprland/language",
   ],
 
   "modules-center": [],
-  
+
   "modules-right": [
     "custom/network",
     "custom/separator",
@@ -20,28 +22,27 @@
     "custom/separator",
     "clock#time",
     "custom/separator",
-    "clock#date"
+    "clock#date",
   ],
+
+  "custom/separator": {
+    "format": "/",
+  },
 
   "hyprland/workspaces": {
     "tooltip": false,
     "format": "{icon}",
     "format-icons": {
-      "active": ""
+      "active": "",
     },
     "persistent-workspaces": {
-      "eDP-1": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9
-      ]
-    }
+      "eDP-1": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+    },
+  },
+
+  "hyprland/language": {
+    "tooltip": false,
+    "format": "<span foreground='#ff6d0f'>󰌌</span>  {short}",
   },
 
   "custom/network": {
@@ -54,12 +55,8 @@
       "disabled": "󰤭",
       "down": "󰤮",
       "danger": "",
-      "safe": "󰤪"
-    }
-  },
-
-  "custom/separator": {
-    "format": "/"
+      "safe": "󰤪",
+    },
   },
 
   "pulseaudio#output": {
@@ -68,7 +65,7 @@
     "format-muted": "<span foreground='#ff6d0f'>󰟎</span>  {volume}%",
     "on-click": "wpctl set-mute @DEFAULT_SINK@ toggle",
     "on-scroll-up": "wpctl set-volume @DEFAULT_SINK@ 5%+ --limit 1.0",
-    "on-scroll-down": "wpctl set-volume @DEFAULT_SINK@ 5%-"
+    "on-scroll-down": "wpctl set-volume @DEFAULT_SINK@ 5%-",
   },
   "pulseaudio#input": {
     "tooltip": false,
@@ -77,24 +74,24 @@
     "format-source-muted": "<span foreground='#ff6d0f'></span>  {volume}%",
     "on-click": "wpctl set-mute @DEFAULT_SOURCE@ toggle",
     "on-scroll-up": "wpctl set-volume @DEFAULT_SOURCE@ 5%+ --limit 1.0",
-    "on-scroll-down": "wpctl set-volume @DEFAULT_SOURCE@ 5%-"
+    "on-scroll-down": "wpctl set-volume @DEFAULT_SOURCE@ 5%-",
   },
 
   "battery": {
     "tooltip": false,
     "format": "<span foreground='#ff6d0f'>󰂀</span> {capacity}%",
-    "format-charging": "<<span foreground='#ff6d0f'>󰂄</span {capacity}%"
+    "format-charging": "<<span foreground='#ff6d0f'>󰂄</span {capacity}%",
   },
 
   "clock#time": {
     "tooltip": true,
     "interval": 1,
-    "format": "<span foreground='#ff6d0f'></span>  {:%H:%M:%S}"
+    "format": "<span foreground='#ff6d0f'></span>  {:%H:%M:%S}",
   },
 
   "clock#date": {
     "tooltip": false,
     "interval": 60,
-    "format": "<span foreground='#ff6d0f'></span>  {:%d/%m/%Y}"
-  }
+    "format": "<span foreground='#ff6d0f'></span>  {:%d/%m/%Y}",
+  },
 }

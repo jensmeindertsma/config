@@ -43,5 +43,5 @@ else
         ACTUAL_IFACE="$ROUTE_IPV6"
     fi 
     
-    echo "{\"text\":\"$ACTUAL_IFACE (danger)\",\"alt\":\"danger\"}"
+    echo "{\"text\":\"$ACTUAL_IFACE\",\"alt\":\"danger\"}"
 fi
