@@ -6,6 +6,8 @@
   "modules-left": [
     "hyprland/workspaces",
     "custom/separator",
+    "hyprland/language",
+    "custom/separator",
     "mpris"
   ],
 
@@ -42,6 +44,11 @@
         9
       ]
     }
+  },
+
+  "hyprland/language": {
+    "tooltip": false,
+    "format": "<span foreground='#ff6d0f'>󰌌</span>  {short}"
   },
 
   "mpris": {
