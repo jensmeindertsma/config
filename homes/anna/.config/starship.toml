@@ -4,7 +4,7 @@
 add_newline = false
 
 format = '''
-$directory$git_branch$git_status
+$directory$git_branch$git_status$python
 [>](bold white) '''
 
 [directory]
@@ -16,3 +16,8 @@ style = "bold yellow"
 
 [git_status]
 style = "bold yellow"
+
+[python]
+symbol = ""
+style = "bold blue"
+format = "running [${symbol} ${pyenv_prefix}(${version} )(\\($virtualenv\\) )]($style)"
