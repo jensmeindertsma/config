@@ -27,3 +27,9 @@
 
 [alias]
     setup = "!git commit --allow-empty -m 'Initialize repository' && git push"
+
+[credential]
+	helper = store
+
+[includeIf "gitdir:~/development/windesheim/"]
+    path = ~/development/windesheim/.gitconfig

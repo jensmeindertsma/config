@@ -47,7 +47,7 @@
 
   "custom/network": {
     "tooltip": false,
-    "interval": 5,
+    "interval": 2,
     "exec": "bash ~/.config/waybar/network.sh",
     "return-type": "json",
     "format": "<span foreground='#ff6d0f'>{icon}</span>  {text}",
@@ -80,7 +80,7 @@
   "battery": {
     "tooltip": false,
     "format": "<span foreground='#ff6d0f'>󰂀</span> {capacity}%",
-    "format-charging": "<<span foreground='#ff6d0f'>󰂄</span {capacity}%",
+    "format-charging": "<span foreground='#ff6d0f'>󰂄</span> {capacity}%",
   },
 
   "clock#time": {
