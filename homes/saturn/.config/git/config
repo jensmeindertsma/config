@@ -27,3 +27,6 @@
 
 [alias]
     setup = "!git commit --allow-empty -m 'Initialize repository' && git push"
+
+[includeIf "gitdir:/Users/Jens/Development/Windesheim/"]
+    path = /Users/Jens/Development/Windesheim/.gitconfig
